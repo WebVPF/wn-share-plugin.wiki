@@ -1,4 +1,4 @@
-![plugin cover](https://repository-images.githubusercontent.com/242692501/f7a64000-56f7-11ea-84bc-bb09ff7977bb)
+![plugin cover](https://repository-images.githubusercontent.com/242692501/b077db80-a151-11eb-967d-3690664db4ad)
 
 Кнопки поделиться - плагин для [Winter CMS](https://wintercms.com). Компонент плагина отображает кнопки Поделиться.
 
