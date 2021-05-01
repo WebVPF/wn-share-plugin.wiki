@@ -1,3 +1,6 @@
+![Версия плагина](https://img.shields.io/github/v/tag/WebVPF/wn-share?label=Версия&logo=semver)
+![Количество установок](https://img.shields.io/packagist/dt/webvpf/share?color=%23f28d1a&label=Установок&logo=Packagist&logoColor=%23f28d1a)
+
 ![plugin cover](https://repository-images.githubusercontent.com/242692501/3e44dc80-a1cd-11eb-83c4-e27c6ef0dc22)
 
 Кнопки поделиться - плагин для [Winter CMS](https://wintercms.com). Компонент плагина отображает кнопки Поделиться.
